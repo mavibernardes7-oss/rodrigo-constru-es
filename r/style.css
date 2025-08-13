@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #F9FAFB;
+    color: #333333;
+    padding-bottom: 70px; /* espaço para rodapé fixo */
+}
+
+/* Cabeçalho com logo à esquerda e links à direita */
+.nav-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #1F4E79, #4DA3D4);
+    padding: 10px 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    font-size: 1.1em;
+}
+
+.nav-links a:hover {
+    color: #FF8C42;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+.logo-container h1, .logo-container p {
+    margin: 0;
+}
+
+.logo-container p {
+    color: #FF8C42;
+}
+
+.logo {
+    width: 80px;
+    height: auto;
+}
+
+.hero {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    color: #1F4E79;
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.1em;
+}
+
+.oferecemos {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.oferecemos h2 {
+    color: #1F4E79;
+    font-size: 2em;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #4DA3D4;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.oferecemos p {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 12px;
+}
+
+/* CSS do card do formulário */
+.form-card {
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Formulário de contato estilizado */
+.form-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-card label {
+    font-weight: 600;
+    color: #1F4E79;
+}
+
+.form-card input,
+.form-card textarea {
+    padding: 12px;
+    border: 2px solid #4DA3D4;
+    border-radius: 8px;
+    font-size: 1em;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-card input:focus,
+.form-card textarea:focus {
+    border-color: #FF8C42;
+}
+
+.form-card button {
+    padding: 12px;
+    background-color: #1F4E79;
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.form-card button:hover {
+    background-color: #FF8C42;
+}
+
+/* Contato direto abaixo do formulário */
+.contato-direto {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 1em;
+    color: #1F4E79;
+}
+
+.contato-direto p {
+    margin: 5px 0;
+    font-weight: 600;
+}
+
+.contato {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.contato h2 {
+    color: #1F4E79;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+/* Rodapé fixo */
+footer {
+    background-color: #1F4E79;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .nav-header {
+        flex-direction: column;
+        align-items: center;
+    }
+    .nav-links {
+        margin-top: 10px;
+    }
+    .cards-container {
+        grid-template-columns: 1fr; /* cards em coluna no celular */
+    }
+    .form-card {
+        width: 90%; /* formulário menor em celulares */
+        padding: 15px;
+    }
+}
